@@ -4,14 +4,21 @@ This directory contains ready-to-publish content for the [wArgs GitHub Wiki](htt
 
 ## What's Here
 
-These are **Markdown files ready to be copied** to your GitHub Wiki:
+**All wiki pages are ready and include real `--help` output!**
 
 | File | Description | Status |
 |------|-------------|--------|
 | `Home.md` | Wiki landing page with navigation | ✅ Ready |
-| `Building-a-Database-CLI.md` | Complete database CLI tutorial | ✅ Ready |
-| `Building-a-File-Manager-CLI.md` | File manager tutorial | ✅ Ready |
+| **Tutorials** | | |
+| `Building-a-Database-CLI.md` | PostgreSQL/MySQL CLI with real --help | ✅ Ready |
+| `Building-a-File-Manager-CLI.md` | File operations with real --help | ✅ Ready |
+| `Building-a-Web-Scraper-CLI.md` | Web scraping with real --help | ✅ Ready |
+| `Building-a-System-Monitor-CLI.md` | System monitoring with real --help | ✅ Ready |
+| **Integration Guides** | | |
 | `Django-Management-Commands.md` | Django integration guide | ✅ Ready |
+| `Flask-CLI-Integration.md` | Flask CLI guide | ✅ Ready |
+| **Resources** | | |
+| `Community-Resources.md` | Plugins, articles, projects | ✅ Ready |
 | `Contributing-to-Wiki.md` | Contribution guidelines | ✅ Ready |
 
 ## How to Publish to GitHub Wiki
@@ -32,8 +39,8 @@ GitHub wikis are Git repositories. You can clone and push:
 # Clone the wiki repo
 git clone https://github.com/cmoxiv/wArgs.wiki.git
 
-# Copy files from this directory
-cp wiki/*.md ../wArgs.wiki/
+# Copy files from wArgs.wiki directory (if not already in it)
+cp wArgs.wiki/*.md ../wArgs.wiki/
 
 # Commit and push
 cd ../wArgs.wiki
@@ -48,9 +55,13 @@ Publish in this order for best experience:
 
 1. **Home.md** - Creates the landing page (rename to `Home` in GitHub)
 2. **Contributing-to-Wiki.md** - Guidelines for contributors
-3. **Building-a-Database-CLI.md** - First tutorial
-4. **Building-a-File-Manager-CLI.md** - Second tutorial
-5. **Django-Management-Commands.md** - First integration guide
+3. **Community-Resources.md** - Community resources page
+4. **Building-a-Database-CLI.md** - Database tutorial
+5. **Building-a-File-Manager-CLI.md** - File manager tutorial
+6. **Building-a-Web-Scraper-CLI.md** - Web scraper tutorial
+7. **Building-a-System-Monitor-CLI.md** - System monitor tutorial
+8. **Django-Management-Commands.md** - Django integration guide
+9. **Flask-CLI-Integration.md** - Flask integration guide
 
 ## Customization
 
@@ -85,46 +96,50 @@ The wiki is organized into these sections:
 ```
 Home
 ├── Tutorials
-│   ├── Building a Database CLI
-│   ├── Building a File Manager CLI
-│   ├── Building a Web Scraper CLI (planned)
-│   └── Building a System Monitor CLI (planned)
+│   ├── Building a Database CLI ✅
+│   ├── Building a File Manager CLI ✅
+│   ├── Building a Web Scraper CLI ✅
+│   └── Building a System Monitor CLI ✅
 ├── Integration Guides
-│   ├── Django Management Commands
-│   ├── Flask CLI Integration (planned)
+│   ├── Django Management Commands ✅
+│   ├── Flask CLI Integration ✅
 │   ├── FastAPI CLI Tools (planned)
 │   └── SQLAlchemy Schema Tools (planned)
 ├── Use Case Studies (planned)
-├── Community Resources (planned)
-└── Contributing to Wiki
+├── Community Resources ✅
+└── Contributing to Wiki ✅
 ```
 
 ## Next Steps
 
-**Planned wiki pages** (contributions welcome!):
+**Additional wiki pages welcome** (contributions encouraged!):
 
 ### Tutorials
-- [ ] Building a Web Scraper CLI
-- [ ] Building a System Monitor CLI
+- [x] Building a Web Scraper CLI ✅
+- [x] Building a System Monitor CLI ✅
 - [ ] Building a Git Helper CLI
 - [ ] Building a DevOps Automation CLI
+- [ ] Building a REST API Client CLI
+- [ ] Building a Log Analyzer CLI
 
 ### Integration Guides
-- [ ] Flask CLI Integration
+- [x] Flask CLI Integration ✅
 - [ ] FastAPI CLI Tools
 - [ ] SQLAlchemy Schema Tools
 - [ ] Pydantic Integration
+- [ ] Celery Task Management
 
-### Resources
-- [ ] Community Plugins
-- [ ] Blog Posts and Articles
-- [ ] Video Tutorials
-- [ ] Related Projects
+### Community Expansion
+- [ ] Community Plugins Directory
+- [ ] Blog Posts and Articles Collection
+- [ ] Video Tutorials Gallery
+- [ ] Projects Showcase (apps using wArgs)
 
 ### Use Cases
 - [ ] Case Study: Data Processing Pipeline
 - [ ] Case Study: DevOps Automation
 - [ ] Case Study: Testing Framework
+- [ ] Case Study: CI/CD Integration
 
 ## Contributing
 
